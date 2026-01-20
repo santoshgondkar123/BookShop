@@ -1,0 +1,79 @@
+{% extends 'store/index.html' %}
+{% load static %}
+{% block container %}
+
+<div class="about-section-bg">
+<div class="container mt-5 about-page">
+    <div class="row">
+        <div class="col-md-6">
+            <h2>About Online Bookshop</h2>
+            <p>
+                Online Bookshop is a modern e-commerce platform designed
+                to make book buying simple, fast, and accessible for
+                everyone.
+            </p>
+
+            <h4>Our Mission</h4>
+            <p>
+                To provide a user-friendly online platform where customers
+                can explore and purchase books anytime, anywhere.
+            </p>
+            <h4 class="mt-4">Why Choose Online Bookshop?</h4>
+        <ul>
+            <li>📚 Wide collection of books</li>
+            <li>🚚 Fast and reliable delivery</li>
+            <li>🔒 Secure and trusted platform</li>
+            <li>💳 Multiple payment options</li>
+        </ul>
+
+        </div>
+
+        <div class="col-md-6">
+            <img src="{% static 'images/Book.jpg' %}"
+                 class="img-fluid rounded"
+                 alt="About Online Bookshop">
+        </div>
+    </div>
+
+    <hr>
+
+    <div class="row text-center mt-4">
+        <div class="col-md-4">
+            <i class="fa fa-book fa-3x text-primary"></i>
+            <h5>Wide Collection</h5>
+            <p>Books from multiple categories and authors.</p>
+        </div>
+
+        <div class="col-md-4">
+            <i class="fa fa-shopping-cart fa-3x text-success"></i>
+            <h5>Easy Ordering</h5>
+            <p>Simple and secure ordering process.</p>
+        </div>
+
+        <div class="col-md-4">
+            <i class="fa fa-lock fa-3x text-warning"></i>
+            <h5>Secure Platform</h5>
+            <p>User data and orders are securely handled.</p>
+        </div>
+    </div>
+    <div class="row text-center mt-5 stats-section">
+    <div class="col-md-3">
+        <h2 class="counter counter-blue" data-target="1000">0</h2>
+        <p>Books Available</p>
+    </div>
+    <div class="col-md-3">
+        <h2 class="counter counter-green" data-target="500">0</h2>
+        <p>Happy Customers</p>
+    </div>
+    <div class="col-md-3">
+        <h2 class="counter counter-orange" data-target="50">0</h2>
+        <p>Authors</p>
+    </div>
+    <div class="col-md-3">
+        <h2 class="counter counter-red" data-target="24">0</h2>
+        <p>Support (Hours)</p>
+    </div>
+</div>
+</div>
+
+{% endblock %}
